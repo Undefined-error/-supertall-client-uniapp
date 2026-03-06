@@ -1,0 +1,78 @@
+<svg width="360" height="115" viewBox="0 0 360 115" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_8_2077)">
+<rect width="360" height="115" fill="#2567E8"/>
+<g clip-path="url(#clip1_8_2077)">
+<mask id="mask0_8_2077" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="-320" y="-126" width="1040" height="692">
+<rect x="-320" y="-126" width="1040" height="692" fill="url(#paint0_diamond_8_2077)"/>
+</mask>
+<g mask="url(#mask0_8_2077)">
+<g opacity="0.9">
+<circle cx="15.0182" cy="21.5639" r="0.600228" fill="white" fill-opacity="0.5"/>
+<circle cx="13.4038" cy="79.739" r="0.76211" fill="white" fill-opacity="0.5"/>
+<circle cx="70.168" cy="72.5704" r="0.69691" fill="white" fill-opacity="0.5"/>
+<circle cx="2.12291" cy="57.8032" r="0.729233" fill="white" fill-opacity="0.4"/>
+<circle cx="206.936" cy="107.518" r="0.718168" fill="white" fill-opacity="0.6"/>
+<circle cx="36.466" cy="37.683" r="0.735984" fill="white" fill-opacity="0.4"/>
+<circle cx="354.292" cy="55.9695" r="0.671462" fill="white" fill-opacity="0.6"/>
+<circle cx="17.0543" cy="69.1817" r="0.859953" fill="white" fill-opacity="0.6"/>
+<circle cx="243.772" cy="86.9322" r="0.85128" fill="white" fill-opacity="0.6"/>
+<circle cx="349.076" cy="67.33" r="0.784446" fill="white" fill-opacity="0.3"/>
+<circle cx="286.221" cy="104.519" r="0.678364" fill="white" fill-opacity="0.4"/>
+<circle cx="245.373" cy="113.988" r="0.676482" fill="white" fill-opacity="0.6"/>
+<circle cx="161.284" cy="45.291" r="0.648472" fill="white" fill-opacity="0.4"/>
+<circle cx="263.237" cy="18.1929" r="0.781325" fill="white" fill-opacity="0.5"/>
+<circle cx="326.601" cy="92.2132" r="0.804688" fill="white" fill-opacity="0.5"/>
+<circle cx="156.784" cy="86.372" r="0.883131" fill="white" fill-opacity="0.5"/>
+<circle cx="103.969" cy="86.2437" r="0.754837" fill="white" fill-opacity="0.5"/>
+<circle cx="322.437" cy="9.90797" r="0.783827" fill="white" fill-opacity="0.4"/>
+<circle cx="317.697" cy="27.0711" r="0.77998" fill="white" fill-opacity="0.4"/>
+<circle cx="181.561" cy="60.2402" r="0.798039" fill="white" fill-opacity="0.6"/>
+<circle cx="39.9863" cy="29.9568" r="0.705573" fill="white" fill-opacity="0.3"/>
+<circle cx="97.5512" cy="88.7056" r="0.848304" fill="white" fill-opacity="0.5"/>
+<circle cx="289.733" cy="86.7188" r="0.637861" fill="white" fill-opacity="0.5"/>
+<circle cx="180.299" cy="93.9042" r="0.719579" fill="white" fill-opacity="0.5"/>
+<circle cx="337.085" cy="30.476" r="0.632627" fill="white" fill-opacity="0.5"/>
+<circle cx="58.9969" cy="104.022" r="0.773981" fill="white" fill-opacity="0.3"/>
+<circle cx="78.3734" cy="38.1536" r="0.614725" fill="white" fill-opacity="0.3"/>
+<circle cx="121.202" cy="105.253" r="0.820446" fill="white" fill-opacity="0.5"/>
+<circle cx="125.12" cy="34.5812" r="0.593954" fill="white" fill-opacity="0.6"/>
+</g>
+<g opacity="0.1">
+<g clip-path="url(#clip2_8_2077)">
+<path d="M20.9103 -48.1694V814.817" stroke="white" stroke-width="0.654481"/>
+<path d="M62.7971 -48.1694V814.817" stroke="white" stroke-width="0.654481"/>
+<path d="M104.684 -48.1694V814.817" stroke="white" stroke-width="0.654481"/>
+<path d="M146.571 -48.1694V814.817" stroke="white" stroke-width="0.654481"/>
+<path d="M188.457 -48.1694V814.817" stroke="white" stroke-width="0.654481"/>
+<path d="M230.344 -48.1694V814.817" stroke="white" stroke-width="0.654481"/>
+<path d="M272.231 -48.1694V814.817" stroke="white" stroke-width="0.654481"/>
+<path d="M314.118 -48.1694V814.817" stroke="white" stroke-width="0.654481"/>
+<path d="M356.005 -48.1694V814.817" stroke="white" stroke-width="0.654481"/>
+</g>
+<g clip-path="url(#clip3_8_2077)">
+<path d="M-314.184 35.6041L934 35.6041" stroke="white" stroke-width="0.654481"/>
+<path d="M-314.184 77.4908L934 77.4908" stroke="white" stroke-width="0.654481"/>
+</g>
+</g>
+</g>
+</g>
+</g>
+<defs>
+<radialGradient id="paint0_diamond_8_2077" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(200 248.5) rotate(90) scale(301.681 701.653)">
+<stop stop-color="white"/>
+<stop offset="1" stop-color="#D9D9D9" stop-opacity="0"/>
+</radialGradient>
+<clipPath id="clip0_8_2077">
+<rect width="360" height="115" fill="white"/>
+</clipPath>
+<clipPath id="clip1_8_2077">
+<rect width="359" height="421" fill="white" transform="translate(0 -52)"/>
+</clipPath>
+<clipPath id="clip2_8_2077">
+<rect width="1248.18" height="806.841" fill="white" transform="translate(-314.184 -48.1694)"/>
+</clipPath>
+<clipPath id="clip3_8_2077">
+<rect width="1248.18" height="806.841" fill="white" transform="translate(-314.184 -48.1694)"/>
+</clipPath>
+</defs>
+</svg>

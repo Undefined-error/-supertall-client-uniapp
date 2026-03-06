@@ -1,0 +1,44 @@
+.item {
+        display:flex;
+        // justify-content: space-between;
+        align-items: center;
+        height:64px;
+        width:328px;
+        background-color: #FFF;
+        border-radius: 4px;
+        padding:16px;
+        // background-color: pink;
+		position:relative;
+		margin-top: 16px;
+        
+        .img {
+                width:32px;
+                height:32px;
+                border-radius: 4px;
+                background: #BAD9FA;
+                color:#FFF;
+                font-size: 16px;
+                font-weight: 500;
+                display:flex;
+                justify-content: center;
+                align-items: center;
+                margin-right: 8px;
+        }
+        
+        .center {
+                color: #333;
+                // font-family: "Source Han Sans CN";
+                font-size: 16px;
+                font-style: normal;
+                font-weight: 500;
+                line-height: 22.4px;
+                
+        }
+        
+        image {
+                width:16px;
+                height:16px;
+				position:absolute;
+				right:16px;
+          }
+}

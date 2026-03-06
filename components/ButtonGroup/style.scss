@@ -1,0 +1,30 @@
+.btntitle {
+	color:#333;
+	font-size:16px;
+	font-weight: 500;
+	margin-bottom: 10px;
+	margin-top: 20px;
+}
+
+.btnGroup {
+	display:grid;
+	grid-template-columns: 104px 104px 104px;
+	grid-gap:8px;
+	
+	:deep(.u-button) {
+		 color:#333;
+		 font-size:14px;
+		 font-weight: 400;
+		 width:104px;
+		 height:36px;
+		 padding:8px 44px;
+		 border-radius:4px;
+		 background-color:#F5F5F5;
+	}
+    
+    :deep(.u-button-active){
+        background: #1d61e71a;
+        border: 1px solid #1d61e780;
+        color:#1D61E7;
+    }
+ }

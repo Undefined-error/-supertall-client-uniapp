@@ -1,0 +1,330 @@
+.alertDeviceBox {
+	width:360px;
+	background: url('@/static/deviceDetailBg.svg') no-repeat;
+	background-color: #f5f5f5;
+    min-height:736px;
+	
+	.main {
+		padding:16px 16px 24px 16px;
+		
+		//实时数据
+		.realTimeData {
+			background-color: #FFF;
+			border-radius: 4px;
+			height:66px;
+			padding:16px;
+			margin-top:8px;
+			display: flex;
+			align-items: center;
+			position:relative;
+			
+			.text {
+				 height:22px;
+				 color: #333333;
+				 font-size: 16px;
+				 font-style: normal;
+				 font-weight: 500;
+				 line-height: 22.4px;
+			}
+			
+			.nub {
+				 align-self: stretch;
+				 color: #2869e8;
+				 text-align: center;
+				 font-size: 24px;
+				 font-style: normal;
+				 font-weight: 700;
+				 line-height: 33.6px;
+				 position: absolute;
+				 right:16px;
+			}
+		}
+		
+		// 预警时间
+		.alertTime {
+			margin-top: 8px;
+			padding: 16px;
+			height:54px;
+			display: flex;
+			justify-content: space-between;
+			align-items: center;
+			border-radius: 4px;
+			background: #FFF;
+			
+			.text {
+			     height:22px;
+				 color: #333333;
+				 font-size: 16px;
+				 font-style: normal;
+				 font-weight: 500;
+				 line-height: 22.4px;
+			}
+			
+			.time {
+				 color: #666666;
+				 text-align: center;
+				 font-size: 12px;
+				 font-style: normal;
+				 font-weight: 400;
+				 line-height: 18px;
+			}
+		}
+		// 预警类型
+		.alertType {
+			margin-top: 8px;
+			padding: 16px;
+			height:54px;
+			display: flex;
+			justify-content: space-between;
+			align-items: center;
+			border-radius: 4px;
+			background: #FFF;
+			
+			.text {
+				height:22px;
+				color: #333333;
+				font-size: 16px;
+				font-style: normal;
+				font-weight: 500;
+				line-height: 22.4px;
+			}
+			
+			.alertIcon {
+				height:19px;
+				width:48px;
+				color: #ffffff;
+				font-size: 10px;
+				font-weight: 400;
+				padding: 2px 4px;
+				display: flex;
+				justify-content: center;
+				align-items: center;
+				border-radius: 2px;
+				// background: #FE1717;
+				margin-left:8px;
+			}
+		}
+		//消警信息
+		.alertMessage {
+			margin-top: 8px;
+			padding: 16px;
+			height:118px;
+			// display: flex;
+			// justify-content: space-between;
+			// align-items: center;
+			border-radius: 4px;
+			background: #FFF;
+			
+			.text {
+				height:22px;
+				color: #333333;
+				font-size: 16px;
+				font-style: normal;
+				font-weight: 500;
+				line-height: 22.4px;
+			}
+			
+			.linkImg {
+				margin-top: 8px;
+				height:56px;
+				padding:8px 16px;
+				border-radius: 4px;
+				background: #dae3f633;
+				display: flex;
+				justify-content: space-around;
+				
+				.left, .right {
+					width:106px;
+					// background-color: pink;
+					
+					.topText {
+						height:22px;
+						color: #333333;
+						text-align: center;
+						font-size: 16px;
+						font-style: normal;
+						font-weight: 700;
+						line-height: 22.4px;
+					}
+					
+					.bottomText {
+						 align-self: stretch;
+						 color: #666666;
+						 text-align: center;
+						 font-size: 12px;
+						 font-style: normal;
+						 font-weight: 400;
+						 line-height: 18px;
+					}
+				} 
+			}
+		}
+		// 消警记录
+		.record {
+			margin-top: 8px;
+			padding: 16px;
+			// height:425px;
+			// display: flex;
+			// justify-content: space-between;
+			// align-items: center;
+			border-radius: 4px;
+			background: #FFF;
+			position:relative;
+			
+			.text {
+				height:22px;
+				color: #333333;
+				font-size: 16px;
+				font-style: normal;
+				font-weight: 500;
+				line-height: 22.4px;
+			}
+			
+			:deep(.u-textarea) {
+				margin-top: 8px;
+				min-height:260px;
+			}
+            
+            :deep(.file-picker__box){
+                width:60px !important;
+                padding-top:60px;
+            }
+            
+            :deep(.uni-file-picker){
+                position: absolute;
+                bottom:125px;
+                left:30px;
+                width:88%;
+            }
+            
+            :deep(.file-picker__progress){
+                height:0px;
+            }
+            
+            :deep(.icon-del-box){
+                width:14px;
+                height:14px; 
+            }
+            
+            :deep(.icon-del){
+                width:10px;
+            }
+            
+            
+            
+            :deep(.icon-add){
+                width:20px;
+
+            }
+			
+			
+			
+			.copy{
+				height:50px;
+				padding:16px;
+				display: flex;
+				align-items: center;
+				position:relative;
+				
+				text{
+					 height:17px;
+					 color: #333333;
+					 font-size: 12px;
+					 font-style: normal;
+					 font-weight: 500;
+					 line-height: 16.8px;
+				}
+				
+				:deep(.u-popup__content){
+					border-radius: 8px 8px 0 0;
+				}
+				
+				.right{
+					position: absolute;
+					right:16px;
+					display:flex;
+					align-items: center;
+					height:18px;
+					// background-color: pink;
+					
+					.select {
+						 color: #666666;
+						 font-size: 12px;
+						 font-style: normal;
+						 font-weight: 400;
+						 line-height: 18px;
+					}
+					
+					image{
+						height:16px;
+						width:16px;
+					}
+				}		
+			}
+			
+		   
+			
+		    .uploadAfter {
+                .info{
+                    position:relative;
+                    margin-top: 8px;
+                    display: flex;
+                    align-items: center;
+                    // background-color:pink;
+                    
+                    .avatar{
+                        height:16px;
+                        width:16px;
+                        margin-right: 8px;
+                    }
+                    .infoName{
+                         color: #666666;
+                         font-size: 12px;
+                         font-style: normal;
+                         font-weight: 400;
+                         line-height: 18px;
+                    }
+                    .infoTime{
+                         position: absolute;
+                         right: 0;
+                         color: #666666;
+                         text-align: center;
+                         font-size: 12px;
+                         font-style: normal;
+                         font-weight: 400;
+                         line-height: 18px;
+                    }
+                }
+                
+                .link {
+                    margin-top: 8px;
+                    border-radius: 4px;
+                    background: #dae3f633;
+                    padding:16px 16px 0px 16px;
+                    
+                    .textarea {
+                          color: #333333;
+                          font-size: 14px;
+                          font-style: normal;
+                          font-weight: 400;
+                          line-height: 21px;
+                    }
+                    .imgShow{
+                        margin-top: 8px;
+                        display: flex;
+                        flex-wrap: wrap;
+                        
+                        .imgItem {
+                            height:48px;
+                            width:48px;
+                            margin-bottom: 8px;
+                            margin-right: 8px;
+                           
+                        }
+                    }
+                }
+                
+            }
+        }
+	}
+}

@@ -1,0 +1,44 @@
+.bbgcontainer {
+	height:76px;
+	width:328px;
+	// background-color: pink;
+	padding:16px;
+	border-radius: 4px;
+	background: #FFF;
+	display: flex;
+	align-items: center;
+	
+	.img {
+		height:40px;
+		width:40px;
+	}
+	
+	.centerText {
+		margin-left: 16px;
+		display: flex;
+		flex-direction: column;
+		justify-content: space-between;
+		gap:4px;
+		
+		.top {
+			line-height: 22.4px;
+			font-size: 16px;
+			color:#333;
+			font-weight: 500;
+			
+		}
+		
+		.bottom {
+			display: flex;
+			align-items: center;
+			
+			
+			.bottomtext {
+				color:#666666;
+				font-size:12px;
+				line-height: 18px;
+				font-weight: 400;
+			}
+		}
+	}
+}

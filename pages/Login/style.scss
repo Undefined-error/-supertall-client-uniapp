@@ -1,0 +1,74 @@
+.logincontainer{
+	width:360px;
+	height:728px;
+	position:relative;
+	
+	.loginBg {
+		width:360px;
+		height:369px;
+		background: url('@/static/loginBg.svg')  center;
+	}
+	
+	.opacity {
+		width:360px;
+		height:367px;
+		// opacity: 0.1;
+		background-color: #F5F5F5;
+		// background-color: pink;
+	}
+	
+	.modal {
+		position:absolute;
+		top:198px;
+		left:16px;
+		
+		.modalContainer {
+			width:328px;
+			height:356px;
+			border-radius: 10px;
+			background-color: #FFF;
+			// background-color: gainsboro;
+			padding:48px 24px;
+			
+			:deep(.uni-forms-item) {
+				margin-bottom: 32px;
+			}
+			
+			:deep(.uni-forms-item__label){
+				color: #000;
+				font-size:14px;
+				font-weight: 500;
+				line-height:19.6px;
+			}
+			
+			:deep(.uni-input-input){
+				color:#1a1c1e;
+				font-size:14px;
+				line-height:19.6px;
+				font-weight:500;
+				
+				overflow: hidden;
+				text-overflow: ellipsis;
+				white-space:nowrap;
+			}
+			
+			:deep(.is-input-border) {
+				height:46px;
+			}
+			
+			.button {
+				display: flex;
+				align-items: center;
+				justify-content: center;
+				height:46px;
+				width:280px;
+				background-color: #1D61E7;
+				border-radius: 4px;
+				color:#fff;
+				font-size:14px;
+				font-weight: 500;
+				line-height:19.6px;
+			}
+		}
+	}
+}

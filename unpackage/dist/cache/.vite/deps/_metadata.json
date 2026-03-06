@@ -1,0 +1,25 @@
+{
+  "hash": "fd6227b6",
+  "configHash": "5af80c60",
+  "lockfileHash": "0a1c9c84",
+  "browserHash": "338c6e0a",
+  "optimized": {
+    "uview-plus": {
+      "src": "../../../../../node_modules/uview-plus/index.js",
+      "file": "uview-plus.js",
+      "fileHash": "8e65975d",
+      "needsInterop": false
+    },
+    "moment": {
+      "src": "../../../../../node_modules/moment/dist/moment.js",
+      "file": "moment.js",
+      "fileHash": "eab9e46c",
+      "needsInterop": false
+    }
+  },
+  "chunks": {
+    "chunk-NAVY3LVQ": {
+      "file": "chunk-NAVY3LVQ.js"
+    }
+  }
+}

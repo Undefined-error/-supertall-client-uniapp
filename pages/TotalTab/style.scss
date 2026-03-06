@@ -1,0 +1,184 @@
+.allTabBG {
+  width: 360px;
+  min-height: 736px;
+  // min-height:780px;
+  padding: 16px 16px 26px 16px;
+  background: linear-gradient(180deg, #3277ff33 -21.47%, #f5f5f533 38.78%), #f5f5f5;
+  // background-size: 100% 100%;
+  position: relative;
+
+  .bgd {
+    min-width: 328px;
+    min-height: 46px;
+    border: 1px solid transparent;
+    border-radius: 4px;
+    background: #dae3f6;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    // overflow: hidden;
+    // position: fixed;
+    // top: 38px;
+    // z-index: 10;
+    // margin-top: 16px;
+    // bottom:16px;
+    // background-color:pink;
+    // z-index:100;
+
+    .nativeClass {
+      width: 160px;
+      height: 38px;
+      border: 1px solid transparent;
+      border-radius: 4px;
+      text-align: center;
+      line-height: 38px;
+      color: #666666;
+      font-size: 16px;
+      font-weight: 400;
+      // position:relative;
+      // overflow: hidden;
+    }
+
+    .activeClass {
+      background-color: #fff;
+      color: #2567e8;
+      font-weight: 600;
+      position: relative;
+      transition: all 0.5s ease;
+    }
+  }
+
+  :deep(.u-subsection--button) {
+    // margin-top: 20px;
+    height: 46px;
+    width: 328px;
+    font-weight: 500;
+  }
+
+  .list {
+    min-height: 736px;
+    // margin-top: 36px;
+
+    .item {
+      max-height: 736px;
+      display: flex;
+      // justify-content: space-between;
+      align-items: center;
+      height: 64px;
+      width: 328px;
+      background-color: #fff;
+      border-radius: 4px;
+      padding: 16px;
+      // background-color: pink;
+      position: relative;
+      margin-top: 16px;
+
+      .img {
+        width: 32px;
+        height: 32px;
+        border-radius: 4px;
+        background: #bad9fa;
+        color: #fff;
+        font-size: 16px;
+        font-weight: 500;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin-right: 8px;
+      }
+
+      .center {
+        color: #333;
+        // font-family: "Source Han Sans CN";
+        font-size: 16px;
+        font-style: normal;
+        font-weight: 500;
+        line-height: 22.4px;
+      }
+
+      image {
+        width: 16px;
+        height: 16px;
+        position: absolute;
+        right: 16px;
+      }
+    }
+    .container {
+      height: 76px;
+      width: 328px;
+      // background-color: pink;
+      padding: 16px;
+      border-radius: 4px;
+      background: #fff;
+      display: flex;
+      align-items: center;
+      position: relative;
+      margin-top: 16px;
+
+      .img {
+        height: 40px;
+        width: 40px;
+      }
+
+      .centerText {
+        margin-left: 16px;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        gap: 4px;
+
+        .top {
+          display: flex;
+          align-items: center;
+
+          .topText {
+            line-height: 22.4px;
+            font-size: 16px;
+            color: #333;
+            font-weight: 500;
+          }
+
+          .alertIcon {
+            height: 19px;
+            width: 48px;
+            color: #ffffff;
+            font-size: 10px;
+            font-weight: 400;
+            padding: 2px 4px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            border-radius: 2px;
+            background: #fe1717;
+            margin-left: 8px;
+          }
+        }
+
+        .bottom {
+          display: flex;
+          align-items: center;
+
+          .locationIcon {
+            height: 16px;
+            width: 16px;
+          }
+
+          .bottomtext {
+            color: #666666;
+            font-size: 12px;
+            line-height: 18px;
+            font-weight: 400;
+            margin-left: 8px;
+          }
+        }
+      }
+
+      .icon {
+        position: absolute;
+        right: 16px;
+        height: 16px;
+        width: 16px;
+      }
+    }
+  }
+}

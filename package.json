@@ -1,0 +1,19 @@
+{
+  "name": "uniapp",
+  "version": "1.0.0",
+  "main": "main.js",
+  "scripts": {},
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "@dcloudio/uni-ui": "^1.5.7",
+    "moment": "^2.30.1",
+    "sass": "^1.81.0",
+    "uview-plus": "^3.3.46"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue-jsx": "^4.1.1"
+  }
+}

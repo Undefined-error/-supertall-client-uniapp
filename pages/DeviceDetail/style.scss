@@ -1,0 +1,355 @@
+.bgc {
+	width:360px;
+	position:relative;
+	background:url('@/static/deviceDetailBg.svg') no-repeat;
+	background-color: #F5F5F5;
+	
+	.main {
+		padding:16px 16px 84px 16px;
+		
+		// 安装信息
+		.setupInformationCard {
+			height:134px;
+			padding:16px;
+			background-color: #FFF;
+			border-radius: 4px;
+			margin-top:8px;
+			// background-color: palegreen;
+			
+			.topText {
+				height:22px;
+				color: #333333;
+				font-size: 16px;
+				font-weight: 500;
+				line-height: 22.4px;
+				margin-bottom: 8px;
+			}
+			
+			.bottomImg {
+				display: flex;
+				align-items: center;
+				position: relative;
+				padding:8px;
+				height:72px;
+				background: #dae3f633;
+				
+				.location {
+					height:16px;
+					width: 16px;
+				}
+				
+				.centerText {
+					height:22px;
+					margin-left: 8px;
+					color:#333;
+					font-size: 16px;
+					font-weight: 500;
+					line-height: 22.4px;
+				}
+				
+				.deviceImg {
+					height:54px;
+					width:54px;
+					position:absolute;
+					right:10px;
+					object-fit: cover; //保持原有尺寸比例。但部分内容可能被剪切。
+				}
+			}
+		}
+		// 运行数据
+		.digitalCard {
+			// height:310px;
+			padding:16px;
+			margin-top: 8px;
+			background-color:#FFF ;
+			border-radius: 4px;
+			position: relative;
+			
+			.digitalText {
+				
+				
+				text {
+					 color: #333333;
+					 font-size: 16px;
+					 font-style: normal;
+					 font-weight: 500;
+					 line-height: 22.4px;
+					 margin-bottom: 8px;
+				}
+                
+                .calendar{
+                    display: flex;
+                    justify-content: space-evenly;
+                    
+                    .timepicker{
+                        display: flex;
+                        top:14px;
+                        // right:16px;
+                        // background-color: pink;
+                        
+                        .btnText{
+                            width:100%;
+                            text-align: center;
+                            color: #333333;
+                            font-size: 16px;
+                            font-style: normal;
+                            font-weight: 500;
+                            line-height: 22.4px;
+                        }
+                        
+                    }
+                }
+                
+				#digitalEChart{
+					min-height:280px;
+                    width:100%;
+					position:relative;
+                    
+                    :deep(.chartsview){
+                        position:absolute;
+                        top:50%;
+                        left:50%;
+                        transform: translate(-50%,-50%);
+                    }
+				}
+			}
+		}
+		// 性能参数
+		.performanceCard {
+			// height:130px;
+			padding:16px;
+			margin-top: 8px;
+			background-color:#FFF;
+			border-radius: 4px;
+			
+			.performanceText {
+				 color: #333333;
+				 font-size: 16px;
+				 font-style: normal;
+				 font-weight: 500;
+				 line-height: 22.4px;
+				 margin-bottom: 8px;
+                 
+                 .smallText{
+                     font-size:12px;
+                     color:#333;
+                     opacity: .5;
+                 }
+			}
+			
+			.parameter1 {
+				// height:68px;
+				padding:8px 16px;
+				border-radius: 4px;
+				background: #dae3f633;
+				display: flex;
+				flex-wrap: wrap;
+				justify-content: space-around;
+				
+				.temValue {
+					width:88px;
+                    padding:0 10px;
+					
+					.topText {
+						 color: #2869e8;
+						 text-align: center;
+						 font-size: 24px;
+						 font-style: normal;
+						 font-weight: 700;
+						 line-height: 33.6px;
+                        
+					}
+					
+					.bottomText {
+						 color: #666666;
+						 text-align: center;
+						 font-size: 12px;
+						 font-style: normal;
+						 font-weight: 400;
+						 line-height: 18px;
+					}
+				}
+			}
+		}
+		// 初始值
+		.initialValueCard {
+			// height:130px;
+			padding:8px 16px;
+			margin-top: 8px;
+			background-color:#FFF;
+			border-radius: 4px;
+			
+			.initialValueText {
+				color: #333333;
+				font-size: 16px;
+				font-style: normal;
+				font-weight: 500;
+				line-height: 22.4px;
+				margin-bottom: 8px;
+                
+                .smallText{
+                    font-size:12px;
+                    color:#333;
+                    opacity: .5;
+                }
+			}
+			
+			.parameter2 {
+				padding:8px 16px;
+				border-radius: 4px;
+				background: #dae3f633;
+				display: flex;				
+				flex-wrap:wrap;
+				justify-content: space-around;
+				
+				.itemValue {
+					width:88px;
+                    padding:0 10px;
+
+                    
+					.topText {
+						 color: #2869e8;
+						 text-align: center;
+						 font-size: 24px;
+						 font-style: normal;
+						 font-weight: 700;
+						 line-height: 33.6px;
+					}
+					
+					.bottomText {
+						 color: #666666;
+						 text-align: center;
+						 font-size: 12px;
+						 font-style: normal;
+						 font-weight: 400;
+						 line-height: 18px;
+					}
+				}
+			}
+		}
+		//说明书
+		.instructionsCard {
+			// height:99px;
+			padding:16px;
+			margin-top: 8px;
+			background-color:#FFF;
+			border-radius: 4px;
+			
+			.instructionsText {
+				color: #333333;
+				font-size: 16px;
+				font-style: normal;
+				font-weight: 500;
+				line-height: 22.4px;
+				margin-bottom: 8px;
+			}
+			
+			.instructionsLink {
+				// height:37px;
+				padding:8px 16px;
+				border-radius: 4px;
+				background: #dae3f633;
+				// display: flex;
+				// align-items: center;
+				// position: relative;
+				
+				.linkItem{
+					height:21px;
+					margin-top: 8px;
+					display: flex;
+					align-items: center;
+					position: relative;
+					
+					.linkImg {
+						height:16px;
+						width:16px;
+					}
+					
+					.instructionsName {
+						 color: #333333;
+						 font-size: 14px;
+						 font-style: normal;
+						 font-weight: 400;
+						 line-height: 21px;
+						 margin-left: 8px;
+					}
+					
+					.downLoad {
+						 color: #2164e7;
+						 font-size: 14px;
+						 font-style: normal;
+						 font-weight: 400;
+						 line-height: 21px;
+						 position:absolute;
+						 right:16px;
+					}
+				}
+			}
+		}
+		
+		//质保文件
+		.documentCard {
+			// height:128px;
+			padding:16px;
+			margin-top: 8px;
+			background-color:#FFF;
+			border-radius: 4px;
+			
+			.documentText {
+				color: #333333;
+				font-size: 16px;
+				font-style: normal;
+				font-weight: 500;
+				line-height: 22.4px;
+				margin-bottom: 8px;
+			}
+			
+			.documentLink {
+				// height:37px;
+				padding:8px 16px;
+				border-radius: 4px;
+				background: #dae3f633;
+				// display: flex;
+				// align-items: center;
+				// position: relative;
+				
+				.linkItem {
+					height:21px;
+					margin-top: 8px;
+					display: flex;
+					align-items: center;
+					position: relative;
+					
+					.linkImg {
+						height:16px;
+						width:16px;
+					}
+					
+					.documentName {
+						 width:197px;
+						 color: #333333;
+						 font-size: 14px;
+						 font-style: normal;
+						 font-weight: 400;
+						 line-height: 21px;
+						 margin-left: 8px;
+						 
+						 overflow: hidden;
+						 text-overflow: ellipsis;
+						 white-space: nowrap;
+					}
+					
+					.downLoad {
+						 color: #2164e7;
+						 font-size: 14px;
+						 font-style: normal;
+						 font-weight: 400;
+						 line-height: 21px;
+						 position:absolute;
+						 right:16px;
+					}
+				}
+			}
+		}
+	}
+}

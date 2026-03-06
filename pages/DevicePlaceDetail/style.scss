@@ -1,0 +1,48 @@
+.container {
+	width: 360px;
+	min-height:736px;
+	background: linear-gradient(180deg, #3277ff33 -21.47%, #f5f5f533 38.78%), #F5F5F5;
+	
+	.main {
+		margin:-2px 16px 26px 16px;
+		.item {
+			margin-bottom: 8px;
+		}
+	}
+	
+	:deep(.u-popup__content) {
+		border-radius: 8px 8px 0 0;
+	}
+	
+	.popupbox {
+		width:360px;
+		padding: 16px;
+		
+		.popuptitle {
+			color:#333;
+			font-size:16px;
+			font-weight:500;
+			line-height: 22.4px;
+			text-align: center;
+		}
+		
+		.btn {
+			display: flex;
+			margin-top: 32px;
+			
+			:deep(.u-button){
+				color:#999;
+				width:120px;
+				height:37px;
+			}
+			
+			:deep(.u-button):nth-child(2){
+				color:#999;
+				width:199px;
+				height:37px;
+				background-color: #DCDCDC;
+			}
+		}
+	}
+	
+}
